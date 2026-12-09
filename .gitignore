@@ -1,0 +1,21 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Environnement virtuel
+.venv/
+
+# Fichiers de configuration locaux
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Fichiers générés par VideoRAG
+data/frames/
+data/chroma_db/
+data/video_courante.txt
