@@ -162,7 +162,3 @@ The main settings can be modified in the source files:
 - Text search is best suited to short, descriptive phrases in English.
 - Search quality depends on the extracted frame rate, model accuracy, and similarity thresholds.
 - Processing time is higher on CPU and for longer videos.
-
-## License
-
-Add a license file if you plan to publish or reuse this project. This README does not grant any additional rights over third-party models or libraries.
